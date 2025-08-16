@@ -1,0 +1,209 @@
+.touchbg
+{
+    background-color: var(--black-color);
+    width: 100%;
+    height: 95vh;
+}
+
+.touchbg h1{
+    font-size: 43px;
+    font-weight: 700;
+    line-height: 130%;
+    margin-bottom: 80px;
+    padding-top: 110px;
+    color: var(--golden-color);
+    font-family: 'Cinzel' ,sans-serif;
+    text-align: center;
+    /* display: flex; */
+    
+}
+
+.inputfle
+{
+    display: flex;
+    gap: 20px;
+flex-wrap: wrap;
+justify-content: center;
+
+}
+.touchbg input
+{
+color: var(--white-color);
+    border: 1px solid var(--darkgrey-color);
+font-size: 19px;
+font-weight: 400;
+padding: 10px;
+padding-left: 30px;
+background-color: transparent;
+outline: none;
+height: 90px;
+margin-top: 25px;
+}
+
+.inputfle input
+{
+    width: 630px;
+    justify-content: center;
+    
+    
+}
+.inputfiles2 
+{
+transform: translateX(146px);
+}
+.inputfiles2 input
+{
+width: 1280px;
+justify-content: center;
+
+}
+.touchbg button
+{
+    
+    outline: none;
+height: 90px;
+margin-top: 25px;
+width: 1280px;
+transform: translateX(146px);
+font-size: 23px;
+font-weight: 500;
+border: none;
+color: var(--white-color);
+background-color: var(  --cream-color);
+cursor: pointer;
+}
+
+/* Base popup style */
+.custom-swal-popup {
+width: 500px !important;
+  max-width: 90%; /* responsive on smaller screens */
+  max-height: 80vh; /* prevent taking full height */
+  padding: 20px !important;
+  border-radius: 15px;
+   overflow-y: auto;
+  /* /* overflow-y: auto; scroll if content too tall  */
+}
+
+.custom-swal-title {
+  font-size: 28px;
+  font-weight: 600;
+  font-family: 'Cinzel', sans-serif;
+}
+
+.custom-swal-btn {
+  padding: 12px 25px;
+  font-size: 18px;
+  border-radius: 8px;
+}
+
+@media screen and (max-width:800px) {
+
+.touchbg
+{
+    background-color: var(--black-color);
+    width: 100%;
+    height: 100vh;
+    margin-top: -10px;
+}
+
+.touchbg h1{
+    font-size: 33px;
+    font-weight: 600;
+    line-height: 130%;
+    margin-bottom: 40px;
+    padding-top: 70px;
+    color: var(--golden-color);
+    font-family: 'Cinzel' ,sans-serif;
+    text-align: center;
+    /* display: flex; */
+    
+}
+
+.inputfle
+{
+    display: flex;
+    /* gap: 20px; */
+flex-wrap: wrap;
+justify-content: center;
+
+}
+.touchbg input
+{
+color: var(--white-color);
+    border: 1px solid var(--darkgrey-color);
+font-size: 16px;
+font-weight: 400;
+padding: 10px;
+padding-left: 30px;
+background-color: transparent;
+outline: none;
+height: 50px;
+margin-top: 25px;
+}
+
+.inputfle input
+{
+    width: 300px;
+    justify-content: center;
+}
+
+.inputfiles2 
+{
+transform: translateX(25px);
+}
+.inputfiles2 input
+{
+width: 300px;
+margin-top: 40px;
+justify-content: center;
+
+}
+.touchbg button
+{
+    
+    outline: none;
+height: 50px;
+margin-top: 40px;
+width: 300px;
+transform: translateX(25px);
+font-size: 19px;
+font-weight: 400;
+border: none;
+color: var(--white-color);
+background-color: var(  --cream-color);
+}
+
+.custom-swal-popup {
+     width: 90% !important;
+    max-height: 70vh; /* shorter height */
+    padding: 15px !important;
+  }
+
+  .custom-swal-title {
+    font-size: 20px;
+  }
+
+  .custom-swal-btn {
+    font-size: 16px;
+    padding: 5px 10px;
+  }
+}
+
+/* Very small screens */
+@media screen and (max-width: 480px) {
+  .custom-swal-popup {
+   width: 90% !important;
+    max-height: 70vh; /* shorter height */
+    padding: 15px !important;
+  }
+
+  .custom-swal-title {
+    font-size: 18px;
+  }
+
+  .custom-swal-btn {
+    font-size: 15px;
+    padding: 8px 18px;
+  }
+
+}

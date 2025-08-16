@@ -1,0 +1,160 @@
+.blackbgabout
+{
+    background-color: var(--black-color);
+    width: 100%;
+    height: 90vh;
+}
+.head h1{
+    font-weight: 500;
+    font-size: 43px;
+    line-height: 100%;
+    letter-spacing: 4%;
+    color: var(--white-color);
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+    padding-top: 20px;
+}
+
+.flexabout
+{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-top: 80px;
+}
+.flexabout img{
+    width: 380px;
+    height: 410px;
+}
+.flexabout img:hover{
+    transform: scale(1.07);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+   transition: 2s;
+    top: 10px;
+}
+.flexabout h1{
+    font-weight: 700;
+    font-size: 45px;
+    line-height: 120%;
+    letter-spacing: 6%;
+    font-family: 'Cinzel', serif;
+    color: var(--golden-color);
+    text-align: center;
+}
+.flexabout p{
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 150%;
+    color: var(--white-color);
+    margin-top: 30px;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+.flexabout button
+{
+    width: 180px;
+    outline: none;
+    border: none;
+    height: 52px;
+    padding: 10px;
+    border-radius: 12px;
+    color: var(--golden-color);
+    letter-spacing: 4%;
+    
+    font-weight: 400;
+    font-size: 19px;
+    line-height: 100%;
+    background-color: var(--darkgrey-color);
+    box-shadow: 2px 2px 10px var(--golden-color,0.3);
+    margin-top: 30px;
+
+}
+.btnread
+{
+    display: flex;
+    justify-content: center;
+}
+.flexabout button:hover
+{
+
+
+background-color: var(--golden-color);
+    color: var(--black-color);
+    cursor: pointer;
+}
+
+
+
+@media screen and (max-width:800px) {
+
+    .head h1{
+    font-weight: 400;
+    font-size: 33px;
+    line-height: 100%;
+    letter-spacing: 4%;
+    color: var(--white-color);
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+    padding-top: 20px;
+}
+.flexabout
+{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-top: 50px;
+}
+.blackbgabout
+{
+    background-color: var(--black-color);
+    width: 100%;
+    height: 180vh;
+
+}
+.flexabout img{
+    width: 280px;
+    height: 310px;
+}
+.flexabout h1{
+    font-weight: 600;
+    font-size: 35px;
+    line-height: 120%;
+    letter-spacing: 6%;
+    font-family: 'Cinzel', serif;
+    color: var(--golden-color);
+    text-align: center;
+}
+.flexabout p{
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 150%;
+    color: var(--white-color);
+    margin-top: 20px;
+    letter-spacing: 1px;
+    text-align: center;
+}
+.flexabout button
+{
+    width: 150px;
+    outline: none;
+    border: none;
+    height: 44px;
+    padding: 7px;
+    border-radius: 12px;
+    color: var(--golden-color);
+    letter-spacing: 4%;
+    
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    background-color: var(--darkgrey-color);
+    box-shadow: 2px 2px 10px var(--golden-color,0.3);
+    margin-top: 30px;
+
+}
+}

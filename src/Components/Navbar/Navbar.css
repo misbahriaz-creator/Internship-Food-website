@@ -1,0 +1,127 @@
+.navbar
+{
+    display: flex;
+    flex-wrap: wrap;
+    background-color: var(--black-color);
+    justify-content: space-around;
+    align-items: center;
+    height: 14vh;
+    width: 100%;
+    padding-block: 4px;
+}
+.menu
+{
+    display: flex;
+    gap: 40px;
+    
+}
+.menu  li{
+    list-style: none;
+    color: var(--white-color);
+    font-size: 19px;
+    font-weight: 400;
+    line-height: 100%;
+    cursor: pointer;
+}
+.logo img{
+    width: 240px;
+    height: 74px;
+    cursor: pointer;
+}
+
+
+#menubar{
+    display: none;
+}
+.menu  li a{
+    list-style: none;
+    text-decoration: none;
+    color: var(--white-color);
+    font-size: 19px;
+    font-weight: 400;
+    line-height: 100%;
+    cursor: pointer;
+}
+.menu li:hover
+{
+    color: var(--golden-color);
+    cursor: pointer;
+    text-decoration: none;
+    text-decoration: underline;
+    text-underline-position: under;
+}
+.menu li a:hover
+{
+    color: var(--golden-color);
+    cursor: pointer;
+    text-decoration: underline;
+    text-underline-position: under;
+
+}
+@media screen and (max-width:800px) {
+
+     #menubar{
+        display: block;
+        position: relative;
+        z-index: 2;
+    }
+
+    .menu li {
+        color: var(--golden-color);
+    }
+    .menu
+    {
+        background-color: rgb(0, 0, 0);
+        height: 50vh;
+        position: fixed;
+        left: -100%;
+        top: 0;
+        flex-direction: column;
+        width: 65%;
+        padding-block: 30px;
+        padding-inline: 30px;
+        text-align: center;
+        font-weight: bold;
+        display: flex; /* still flex but off-screen */
+        transition: left 0.5s ease;
+         z-index: 9999;
+    }
+.menu  li a{
+    list-style: none;
+    text-decoration: none;
+    color: var(--golden-color);
+    font-size: 19px;
+    font-weight: 400;
+    line-height: 100%;
+    cursor: pointer;
+}
+.menu li:hover
+{
+    color: var(--golden-color);
+    cursor: pointer;
+    text-decoration: none;
+    text-decoration: underline;
+    text-underline-position: under;
+}
+.menu li a:hover
+{
+    color: var(--golden-color);
+    cursor: pointer;
+    text-decoration: underline;
+    text-underline-position: under;
+
+}
+    .newsidebar{
+        left: 0;
+        transition: 0.5s ease;     
+        /* width: 40%; */
+    }
+
+    .logo img{
+    width: 200px;
+    height: 64px;
+    cursor: pointer;
+}
+
+}
+

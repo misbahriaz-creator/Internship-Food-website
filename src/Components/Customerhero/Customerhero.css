@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&display=swap');
+
+.bgimghero
+{
+    background-image: url('../Images/heroimage4.jpg');
+    height: 85vh;
+    width: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bgimghero h1{
+    color: var(--golden-color);
+    font-weight: 600;
+    font-size: 65px;
+    line-height: 110%;
+    font-family: 'Cinzel', serif;
+    letter-spacing: 6%;
+
+}
+
+
+
+
+
+
+
+@media screen and (max-width:800px) {
+
+     .bgimghero
+    {
+       margin-top: -10px;
+       height: 20vh;
+        width: 100%;
+        background-size: contain;
+    }
+.bgimghero h1{
+    
+    font-weight: 600;
+    font-size: 25px;
+    line-height: 120%;
+    
+    letter-spacing: 5%;
+
+}
+
+
+}

@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&display=swap');
+
+
+.bgimghero h1{
+    color: var(--golden-color);
+    font-weight: 600;
+    font-size: 100px;
+    line-height: 150%;
+    font-family: 'Cinzel', serif;
+    letter-spacing: 2px;
+
+}
+
+
+
+
+
+
+
+@media screen and (max-width:800px) {
+
+     .bgimghero
+    {
+       margin-top: -10px;
+       height: 20vh;
+        width: 100%;
+        background-size: contain;
+    }
+.bgimghero h1{
+    
+    font-weight: 600;
+    font-size: 25px;
+    line-height: 120%;
+    
+    letter-spacing: 5%;
+
+}
+
+}

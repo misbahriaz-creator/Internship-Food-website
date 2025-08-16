@@ -1,0 +1,190 @@
+.bgfind
+{
+    background-color: var(--black-color);
+    height: 85vh;
+    width: 100%;
+}
+
+.bgfind h1{
+     font-size: 43px;
+    font-weight: 700;
+    line-height: 130%;
+    margin-bottom: 80px;
+    padding-top: 50px;
+    letter-spacing: 1.5px;
+    color: var(--golden-color);
+    font-family: 'Cinzel' ,sans-serif;
+    text-align: center;
+}
+
+
+.flexfind
+{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+}
+
+
+
+.contentflexfind h3
+{
+font-weight: 500;
+font-size: 33px;
+color: var(--white-color);
+line-height: 100%;
+text-align: center;
+margin-bottom: 70px;
+}
+
+
+
+.cardicon
+{
+    display: flex;
+    /* flex-wrap: wrap; */
+    /* justify-content: space-around; */
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+}
+
+.card1 
+{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin-bottom: 40px;
+}
+
+.iconfind
+{
+    justify-content: center;
+    display: flex;
+
+}
+.find
+{
+    color: var(--golden-color);
+    width: 46px;
+    height: 55px;
+    margin-bottom: 15px;
+    
+}
+
+.card1 h5{
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 120%;
+    color: var(--white-color);
+    text-align: center;
+}
+.card1 h6{
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 120%;
+    color: var(--white-color);
+    text-align: center;
+}
+
+
+
+@media screen and (max-width:800px) {
+    .bgfind
+{
+    background-color: var(--black-color);
+    height: 150vh;
+    width: 100%;
+}
+
+.bgfind h1{
+     font-size: 35px;
+    font-weight: 600;
+    line-height: 130%;
+    margin-bottom: 80px;
+    padding-top: 20px;
+    letter-spacing: 1.5px;
+    color: var(--golden-color);
+    font-family: 'Cinzel' ,sans-serif;
+    text-align: center;
+}
+.map iframe
+{
+    height: 300px;
+   
+    width: 50%;
+}
+
+.flexfind
+{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+}
+
+
+
+.contentflexfind h3
+{
+font-weight: 400;
+font-size: 26px;
+color: var(--white-color);
+line-height: 100%;
+text-align: center;
+margin-bottom: 70px;
+margin-top: -20px;
+}
+
+
+
+.cardicon
+{
+    display: flex;
+    /* flex-wrap: wrap; */
+    /* justify-content: space-around; */
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+}
+
+.card1 
+{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin-bottom: 40px;
+}
+
+.iconfind
+{
+    justify-content: center;
+    display: flex;
+
+}
+.find
+{
+    color: var(--golden-color);
+    width: 36px;
+    height: 45px;
+    margin-bottom: 15px;
+    
+}
+
+.card1 h5{
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 120%;
+    color: var(--white-color);
+    text-align: center;
+}
+.card1 h6{
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 120%;
+    color: var(--white-color);
+    text-align: center;
+}
+
+}
